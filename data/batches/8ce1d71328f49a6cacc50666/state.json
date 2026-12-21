@@ -1,0 +1,96 @@
+{
+  "id": "8ce1d71328f49a6cacc50666",
+  "label": "ap",
+  "created": "2026-12-21T15:17:12+00:00",
+  "phase": "finished",
+  "mode": "folders",
+  "files": 7,
+  "bytes": 8165801,
+  "docs": [
+    {
+      "id": "0001",
+      "name": "1",
+      "filename": "2112202609283935371.pdf",
+      "attachments": 0,
+      "status": "error",
+      "pages": null,
+      "format": null,
+      "annotation": "",
+      "error": "Фамилия или имя заявителя не распознаны."
+    },
+    {
+      "id": "0002",
+      "name": "2",
+      "filename": "2112202609315235372.pdf",
+      "attachments": 0,
+      "status": "error",
+      "pages": null,
+      "format": null,
+      "annotation": "",
+      "error": "Фамилия или имя заявителя не распознаны."
+    },
+    {
+      "id": "0003",
+      "name": "3",
+      "filename": "2112202609341335373.pdf",
+      "attachments": 0,
+      "status": "error",
+      "pages": null,
+      "format": null,
+      "annotation": "",
+      "error": "Фамилия или имя заявителя не распознаны."
+    },
+    {
+      "id": "0004",
+      "name": "4",
+      "filename": "2112202609365035374.pdf",
+      "attachments": 0,
+      "status": "review",
+      "pages": 5,
+      "format": "president_admin",
+      "annotation": "",
+      "error": "",
+      "fabula_status": "needs_review",
+      "annotation_source": "empty"
+    },
+    {
+      "id": "0005",
+      "name": "5",
+      "filename": "2112202609401335375.pdf",
+      "attachments": 0,
+      "status": "error",
+      "pages": null,
+      "format": null,
+      "annotation": "",
+      "error": "Фамилия или имя заявителя не распознаны."
+    },
+    {
+      "id": "0006",
+      "name": "6",
+      "filename": "2112202609402835376.pdf",
+      "attachments": 0,
+      "status": "error",
+      "pages": null,
+      "format": null,
+      "annotation": "",
+      "error": "Фамилия или имя заявителя не распознаны."
+    },
+    {
+      "id": "0007",
+      "name": "7",
+      "filename": "2112202609515635379.pdf",
+      "attachments": 0,
+      "status": "error",
+      "pages": null,
+      "format": null,
+      "annotation": "",
+      "error": "Фамилия или имя заявителя не распознаны."
+    }
+  ],
+  "message": "Готово 1 из 7.",
+  "settings": {
+    "no_fabula": false,
+    "no_stamp": false,
+    "keep_alive": "0"
+  }
+}

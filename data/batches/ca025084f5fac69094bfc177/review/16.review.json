@@ -1,0 +1,116 @@
+{
+  "status": "draft",
+  "source": "Обращение.pdf",
+  "pages": 2,
+  "appeal_pages": 1,
+  "attachments": [
+    {
+      "filename": "e059c74834f814b0ef3ee4a64059141f.docx",
+      "kind": "attachment",
+      "start_page": 2,
+      "pages": 1
+    }
+  ],
+  "manifest": [
+    {
+      "filename": "Обращение.pdf",
+      "kind": "appeal",
+      "start_page": 1,
+      "pages": 1
+    },
+    {
+      "filename": "e059c74834f814b0ef3ee4a64059141f.docx",
+      "kind": "attachment",
+      "start_page": 2,
+      "pages": 1
+    }
+  ],
+  "methods": [
+    "text"
+  ],
+  "stamp": {
+    "owner": "ГВСУ СК РОССИИ",
+    "date": "21.12.2026",
+    "number": "00000-00-Ж",
+    "consists": "2"
+  },
+  "extracted": {
+    "surname": "Кузнецова",
+    "given_name": "Наталия",
+    "patronymic": "Петровна",
+    "organization": "",
+    "occupation": "",
+    "email": "your-protektor@bk.ru",
+    "phone": "+79044056033",
+    "address": "Москва, ул. Космонавтов, д.18, к.2",
+    "appeal_id": "239696",
+    "attachment": "Катаев ГВСУ избиение повторн.docx",
+    "topic": "Из обращения: «Избиение Катаева А.В. повторное обращение»",
+    "form_type": "gvsu_web"
+  },
+  "warnings": [
+    "Регистрационный номер ЭОС неизвестен: RegNumer оставлен пустым.",
+    "Адресат ЭОС не задан; блок Addressee не создан. Получатель письма из PDF не приравнивается к адресату ЭОС.",
+    "Неизвестные служебные поля header: msg_id, time, time2, from_org_id, from_sys_id, from_organization, to_organization, msg_acknow, from_system_details",
+    "idnumber документа неизвестен.",
+    "expansion/RC@consists неизвестно: требуется уточнение формата импорта.",
+    "На штампе тестовый № 00000-00-Ж; настоящий номер ЭОС неизвестен и не внесён в XML.",
+    "На штампе указана сегодняшняя дата по Москве; дата регистрации ЭОС в XML берётся только из подтверждённых реквизитов.",
+    "Выдержка скопирована из распознанного текста. Возможны ошибки OCR.",
+    "Часть вопросов не прошла проверку. Результат может быть неполным."
+  ],
+  "pipeline_version": "1.0",
+  "review_required": true,
+  "original_topic": "Избиение Катаева А.В. повторное обращение",
+  "annotation_source": "excerpt",
+  "annotation": "Из обращения: «Избиение Катаева А.В. повторное обращение»",
+  "recognized_pages": 1,
+  "fabula": {
+    "schema_version": "1.0",
+    "pilot_version": "1.4",
+    "rules_version": "1.0-pilot",
+    "status": "needs_review",
+    "review_required": true,
+    "model": "qwen3:4b-instruct",
+    "recognition_methods": [
+      "text"
+    ],
+    "source_pages": 1,
+    "body_chars": 41,
+    "stats": {
+      "wall_seconds": 20.65,
+      "model": "qwen3:4b-instruct",
+      "num_ctx": 4096,
+      "prompt_tokens": 1521,
+      "generated_tokens": 205,
+      "done_reason": "stop",
+      "model_nonempty_fact_fields": 1
+    },
+    "warnings": [],
+    "issues": [
+      {
+        "category": "crime_minor",
+        "category_quote": "Избиение Катаева А.В.",
+        "facts": {
+          "relation": null,
+          "name": null,
+          "birth_date": null,
+          "unit": null,
+          "service": null,
+          "region": null
+        },
+        "markers": [],
+        "category_blocked": true,
+        "warnings": [
+          "Цитата не прошла консервативную проверку категории; требуется ручная фабула.",
+          "name: цитата не найдена в исходном тексте; факт исключён.",
+          "Метка не подтверждена цитатой/правилом; исключена."
+        ],
+        "derived_fields": [],
+        "fabula": null
+      }
+    ]
+  },
+  "body": "Избиение Катаева А.В. повторное обращение",
+  "body_usable": true
+}

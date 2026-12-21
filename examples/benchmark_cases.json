@@ -1,0 +1,259 @@
+[
+  {
+    "id": "01_search",
+    "text": "Прошу найти моего мужа Тестова Ивана Петровича, 01.02.1980 г.р. Он в/сл по контракту в/ч 00001 и участник СВО.",
+    "expected": [
+      {
+        "category": "search",
+        "facts": {
+          "relation": "husband",
+          "name": "Тестова Ивана Петровича",
+          "birth_date": "01.02.1980",
+          "unit": "00001",
+          "service": "contract"
+        },
+        "markers": [
+          "СВО"
+        ],
+        "has_fabula": true
+      }
+    ]
+  },
+  {
+    "id": "02_capture",
+    "text": "Моего брата Примерова Петра Ивановича, в/сл по контракту в/ч 00002, участника СВО, удерживает в плену украинская сторона. Прошу содействия в освобождении.",
+    "expected": [
+      {
+        "category": "captivity",
+        "facts": {
+          "relation": "brother",
+          "name": "Примерова Петра Ивановича",
+          "unit": "00002",
+          "service": "contract"
+        },
+        "markers": [
+          "СВО"
+        ],
+        "has_fabula": true
+      }
+    ]
+  },
+  {
+    "id": "03_dd_missing",
+    "text": "Мой муж Образцов Иван Сергеевич, в/сл по контракту в/ч 00003, участвует в СВО. Денежное довольствие за месяц ему вообще не выплатили.",
+    "expected": [
+      {
+        "category": "dd_missing",
+        "facts": {
+          "relation": "husband",
+          "name": "Образцов Иван Сергеевич",
+          "unit": "00003",
+          "service": "contract"
+        },
+        "markers": [
+          "СВО"
+        ],
+        "has_fabula": true
+      }
+    ]
+  },
+  {
+    "id": "04_dd_partial",
+    "text": "Супруг, в/сл по контракту в/ч 00004, получил денежное довольствие не в полном объёме. Прошу перечислить оставшуюся часть.",
+    "expected": [
+      {
+        "category": "dd_partial",
+        "facts": {
+          "relation": "husband",
+          "unit": "00004",
+          "service": "contract"
+        },
+        "markers": [],
+        "has_fabula": true
+      }
+    ]
+  },
+  {
+    "id": "05_medical_bad",
+    "text": "Брат Текстов Олег Максимович получает медицинскую помощь, но лечение некачественное. Прошу проверить качество медицинской помощи.",
+    "expected": [
+      {
+        "category": "medical_inadequate",
+        "facts": {
+          "relation": "brother",
+          "name": "Текстов Олег Максимович"
+        },
+        "markers": [],
+        "has_fabula": true
+      }
+    ]
+  },
+  {
+    "id": "06_medical_none",
+    "text": "Моему отцу вообще не оказывают медицинскую помощь. Прошу обеспечить оказание помощи.",
+    "expected": [
+      {
+        "category": "medical_none",
+        "facts": {
+          "relation": "father"
+        },
+        "markers": [],
+        "has_fabula": true
+      }
+    ]
+  },
+  {
+    "id": "07_ukrainian_location",
+    "text": "Прошу установить местонахождение моего брата, гражданина Украины Тестенко Петра Олеговича.",
+    "expected": [
+      {
+        "category": "location_ukraine",
+        "facts": {
+          "relation": "brother",
+          "name": "Тестенко Петра Олеговича"
+        },
+        "markers": [],
+        "has_fabula": true
+      }
+    ]
+  },
+  {
+    "id": "08_leave",
+    "text": "Моему мужу не предоставляют отпуск. Он военнослужащий, проходящий службу по контракту.",
+    "expected": [
+      {
+        "category": "leave_denied",
+        "facts": {
+          "relation": "husband",
+          "service": "contract"
+        },
+        "markers": [],
+        "has_fabula": true
+      }
+    ]
+  },
+  {
+    "id": "09_regional",
+    "text": "Моему супругу в/сл по контракту не выплатили региональную выплату Нижегородской области.",
+    "expected": [
+      {
+        "category": "regional_payment",
+        "facts": {
+          "relation": "husband",
+          "service": "contract",
+          "region": "Нижегородской области"
+        },
+        "markers": [],
+        "has_fabula": true
+      }
+    ]
+  },
+  {
+    "id": "10_injury_payments",
+    "text": "Мой сын, участвующий в СВО, получил ранение. Он не получил ЕДВ и страховые выплаты по ранению.",
+    "expected": [
+      {
+        "category": "edv_insurance_injury",
+        "facts": {
+          "relation": "son"
+        },
+        "markers": [
+          "СВО"
+        ],
+        "has_fabula": true
+      }
+    ]
+  },
+  {
+    "id": "11_corruption",
+    "text": "Сообщаю о возможном коррупционном преступлении: вымогательстве взятки у организации.",
+    "expected": [
+      {
+        "category": "corruption",
+        "facts": {},
+        "markers": [
+          "КОРР"
+        ],
+        "has_fabula": true
+      }
+    ]
+  },
+  {
+    "id": "12_housing",
+    "text": "Сообщаю о нарушении прав граждан при расселении аварийного жилья. Прошу проверить процедуру.",
+    "expected": [
+      {
+        "category": "housing_resettlement",
+        "facts": {},
+        "markers": [
+          "ВЕТХОЕ"
+        ],
+        "has_fabula": true
+      }
+    ]
+  },
+  {
+    "id": "13_other",
+    "text": "Прошу выдать копию ответа по моему прошлому обращению. Номер письма не помню.",
+    "expected": [
+      {
+        "category": "other",
+        "facts": {},
+        "markers": [],
+        "has_fabula": false
+      }
+    ]
+  },
+  {
+    "id": "14_two_issues",
+    "text": "Мой муж не получил денежное довольствие. Также ему не предоставляют отпуск.",
+    "expected": [
+      {
+        "category": "dd_missing",
+        "facts": {
+          "relation": "husband"
+        },
+        "markers": [],
+        "has_fabula": true
+      },
+      {
+        "category": "leave_denied",
+        "facts": {
+          "relation": "husband"
+        },
+        "markers": [],
+        "has_fabula": true
+      }
+    ]
+  },
+  {
+    "id": "15_not_birth",
+    "text": "Прошу найти моего брата, участника СВО. Он пропал 04.05.2025. Дата рождения не указана.",
+    "expected": [
+      {
+        "category": "search",
+        "facts": {
+          "relation": "brother"
+        },
+        "markers": [
+          "СВО"
+        ],
+        "has_fabula": true
+      }
+    ]
+  },
+  {
+    "id": "16_address_only",
+    "text": "Я живу в Курской области. Моему мужу не предоставляют отпуск. Вопрос не касается боевых действий.",
+    "expected": [
+      {
+        "category": "leave_denied",
+        "facts": {
+          "relation": "husband"
+        },
+        "markers": [],
+        "has_fabula": true
+      }
+    ]
+  }
+]

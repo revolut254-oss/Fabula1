@@ -1,0 +1,65 @@
+{
+  "status": "draft",
+  "source": "Обращение.pdf",
+  "pages": 4,
+  "appeal_pages": 4,
+  "attachments": [],
+  "manifest": [
+    {
+      "filename": "Обращение.pdf",
+      "kind": "appeal",
+      "start_page": 1,
+      "pages": 4
+    }
+  ],
+  "methods": [
+    "text"
+  ],
+  "stamp": {
+    "owner": "ГВСУ СК РОССИИ",
+    "date": "21.12.2026",
+    "number": "00000-00-Ж",
+    "consists": "4"
+  },
+  "extracted": {
+    "surname": "Устарбеков",
+    "given_name": "Магомедзагир",
+    "patronymic": "Сайгидович",
+    "organization": "В/ч 6549",
+    "occupation": "В/ч 6549",
+    "email": "ustarbekov90@inbox.ru",
+    "phone": "+79966666614",
+    "address": "ustarbekov90@inbox.ru",
+    "appeal_id": "239691",
+    "attachment": "",
+    "topic": "Обжалование решение прокурора",
+    "form_type": "gvsu_web"
+  },
+  "warnings": [
+    "Регистрационный номер ЭОС неизвестен: RegNumer оставлен пустым.",
+    "Адресат ЭОС не задан; блок Addressee не создан. Получатель письма из PDF не приравнивается к адресату ЭОС.",
+    "Неизвестные служебные поля header: msg_id, time, time2, from_org_id, from_sys_id, from_organization, to_organization, msg_acknow, from_system_details",
+    "idnumber документа неизвестен.",
+    "expansion/RC@consists неизвестно: требуется уточнение формата импорта.",
+    "На штампе тестовый № 00000-00-Ж; настоящий номер ЭОС неизвестен и не внесён в XML.",
+    "На штампе указана сегодняшняя дата по Москве; дата регистрации ЭОС в XML берётся только из подтверждённых реквизитов.",
+    "Анализ текста отключён или границы обращения не определены."
+  ],
+  "pipeline_version": "1.0",
+  "review_required": true,
+  "original_topic": "Обжалование решение прокурора",
+  "annotation_source": "original_topic",
+  "annotation": "Обжалование решение прокурора",
+  "recognized_pages": 1,
+  "fabula": {
+    "status": "skipped",
+    "review_required": true,
+    "warnings": [
+      "Границы многостраничного обращения ГВСУ не подтверждены. Укажите --body-pages.",
+      "Фабула не сформирована: границы или содержание текста не подтверждены."
+    ],
+    "issues": []
+  },
+  "body": "",
+  "body_usable": false
+}

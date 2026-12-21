@@ -1,0 +1,41 @@
+{
+  "id": "56ac3e46f7f691a406536a78",
+  "label": "Пакет из 2 PDF",
+  "created": "2026-12-21T13:37:51+00:00",
+  "phase": "finished",
+  "mode": "files",
+  "files": 2,
+  "bytes": 1022009,
+  "docs": [
+    {
+      "id": "0001",
+      "name": "f8943953caae49fa3794284ff791cc6b",
+      "filename": "f8943953caae49fa3794284ff791cc6b.pdf",
+      "attachments": 0,
+      "status": "error",
+      "pages": null,
+      "format": null,
+      "annotation": "",
+      "error": "Фамилия или имя заявителя не распознаны."
+    },
+    {
+      "id": "0002",
+      "name": "Обращение",
+      "filename": "Обращение.pdf",
+      "attachments": 0,
+      "status": "review",
+      "pages": 2,
+      "format": "gvsu_web",
+      "annotation": "Спуск запрещен! Коррупция!",
+      "error": "",
+      "fabula_status": "skipped",
+      "annotation_source": "original_topic"
+    }
+  ],
+  "message": "Обработано 1 из 2. Проверьте фабулы и реквизиты.",
+  "settings": {
+    "no_fabula": false,
+    "no_stamp": false,
+    "keep_alive": "0"
+  }
+}

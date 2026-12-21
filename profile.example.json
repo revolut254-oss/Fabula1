@@ -1,0 +1,42 @@
+{
+  "header": {
+    "time": null,
+    "time2": null,
+    "msg_id": null,
+    "msg_acknow": null,
+    "from_org_id": null,
+    "from_organization": null,
+    "from_sys_id": null,
+    "from_system": null,
+    "from_system_details": null,
+    "to_organization": null
+  },
+  "document": {
+    "kind": "Обращения граждан",
+    "UID": null,
+    "idnumber": null
+  },
+  "registration": {
+    "number": null,
+    "regdate": null
+  },
+  "addressee": {
+    "fullname": null,
+    "shortname": null,
+    "address": {
+      "settlement": null,
+      "region": null,
+      "postcode": null,
+      "nontypical": null
+    },
+    "email": null,
+    "official_name": null
+  },
+  "expansion": {
+    "consists": null,
+    "rc_comment": null
+  },
+  "stamp": {
+    "owner": "ГВСУ СК РОССИИ"
+  }
+}

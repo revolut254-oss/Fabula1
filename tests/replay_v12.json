@@ -1,0 +1,733 @@
+[
+  {
+    "id": "01_search",
+    "raw": {
+      "issues": [
+        {
+          "category": "search",
+          "facts": {
+            "birth_date": {
+              "quote": "01.02.1980 г.р.",
+              "value": "01.02.1980"
+            },
+            "name": {
+              "quote": "Тестова Ивана Петровича",
+              "value": "Тестова Ивана Петровича"
+            },
+            "region": {
+              "quote": "",
+              "value": ""
+            },
+            "relation": {
+              "quote": "мой муж",
+              "value": "husband"
+            },
+            "service": {
+              "quote": "в/сл по контракту в/ч 00001",
+              "value": "contract"
+            },
+            "unit": {
+              "quote": "в/ч 00001",
+              "value": "00001"
+            }
+          },
+          "markers": [
+            {
+              "quote": "участник СВО",
+              "value": "СВО"
+            }
+          ],
+          "quote": "Прошу найти моего мужа Тестова Ивана Петровича, 01.02.1980 г.р. Он в/сл по контракту в/ч 00001 и участник СВО."
+        }
+      ]
+    }
+  },
+  {
+    "id": "02_capture",
+    "raw": {
+      "issues": [
+        {
+          "category": "captivity",
+          "facts": {
+            "birth_date": {
+              "quote": "",
+              "value": ""
+            },
+            "name": {
+              "quote": "Примерова Петра Ивановича",
+              "value": "Примерова Петра Ивановича"
+            },
+            "region": {
+              "quote": "",
+              "value": ""
+            },
+            "relation": {
+              "quote": "брата",
+              "value": "brother"
+            },
+            "service": {
+              "quote": "в/сл по контракту в/ч 00002",
+              "value": "contract"
+            },
+            "unit": {
+              "quote": "в/ч 00002",
+              "value": "00002"
+            }
+          },
+          "markers": [
+            {
+              "quote": "участника СВО",
+              "value": "СВО"
+            },
+            {
+              "quote": "удерживает в плену украинская сторона",
+              "value": "Курская обл."
+            }
+          ],
+          "quote": "Моего брата Примерова Петра Ивановича, в/сл по контракту в/ч 00002, участника СВО, удерживает в плену украинская сторона."
+        }
+      ]
+    }
+  },
+  {
+    "id": "03_dd_missing",
+    "raw": {
+      "issues": [
+        {
+          "category": "dd_missing",
+          "facts": {
+            "birth_date": {
+              "quote": "",
+              "value": ""
+            },
+            "name": {
+              "quote": "мой муж Образцов Иван Сергеевич",
+              "value": "Образцов Иван Сергеевич"
+            },
+            "region": {
+              "quote": "",
+              "value": ""
+            },
+            "relation": {
+              "quote": "мой муж",
+              "value": "husband"
+            },
+            "service": {
+              "quote": "в/сл по контракту в/ч 00003",
+              "value": "contract"
+            },
+            "unit": {
+              "quote": "в/ч 00003",
+              "value": "00003"
+            }
+          },
+          "markers": [
+            {
+              "quote": "Мой муж Образцов Иван Сергеевич, в/сл по контракту в/ч 00003, участвует в СВО. Денежное довольствие за месяц ему вообще не выплатили.",
+              "value": "СВО"
+            },
+            {
+              "quote": "Денежное довольствие за месяц ему вообще не выплатили",
+              "value": "СВО"
+            }
+          ],
+          "quote": "Денежное довольствие за месяц ему вообще не выплатили"
+        }
+      ]
+    }
+  },
+  {
+    "id": "04_dd_partial",
+    "raw": {
+      "issues": [
+        {
+          "category": "dd_partial",
+          "facts": {
+            "birth_date": {
+              "quote": "",
+              "value": ""
+            },
+            "name": {
+              "quote": "",
+              "value": ""
+            },
+            "region": {
+              "quote": "",
+              "value": ""
+            },
+            "relation": {
+              "quote": "",
+              "value": ""
+            },
+            "service": {
+              "quote": "",
+              "value": ""
+            },
+            "unit": {
+              "quote": "",
+              "value": ""
+            }
+          },
+          "markers": [
+            {
+              "quote": "Супруг, в/сл по контракту в/ч 00004, получил денежное довольствие не в полном объёме",
+              "value": "СВО"
+            }
+          ],
+          "quote": "Супруг, в/сл по контракту в/ч 00004, получил денежное довольствие не в полном объёме"
+        }
+      ]
+    }
+  },
+  {
+    "id": "05_medical_bad",
+    "raw": {
+      "issues": [
+        {
+          "category": "medical_inadequate",
+          "facts": {
+            "birth_date": {
+              "quote": "",
+              "value": ""
+            },
+            "name": {
+              "quote": "брат Текстов Олег Максимович",
+              "value": "брат Текстов Олег Максимович"
+            },
+            "region": {
+              "quote": "",
+              "value": ""
+            },
+            "relation": {
+              "quote": "брат",
+              "value": "brother"
+            },
+            "service": {
+              "quote": "",
+              "value": ""
+            },
+            "unit": {
+              "quote": "",
+              "value": ""
+            }
+          },
+          "markers": [
+            {
+              "quote": "Брат Текстов Олег Максимович получает медицинскую помощь, но лечение некачественное",
+              "value": "СВО"
+            }
+          ],
+          "quote": "Брат Текстов Олег Максимович получает медицинскую помощь, но лечение некачественное"
+        }
+      ]
+    }
+  },
+  {
+    "id": "06_medical_none",
+    "raw": {
+      "issues": [
+        {
+          "category": "medical_none",
+          "facts": {
+            "birth_date": {
+              "quote": "",
+              "value": ""
+            },
+            "name": {
+              "quote": "мой отец",
+              "value": "мой отец"
+            },
+            "region": {
+              "quote": "",
+              "value": ""
+            },
+            "relation": {
+              "quote": "мой отец",
+              "value": "father"
+            },
+            "service": {
+              "quote": "",
+              "value": ""
+            },
+            "unit": {
+              "quote": "",
+              "value": ""
+            }
+          },
+          "markers": [
+            {
+              "quote": "Моему отцу вообще не оказывают медицинскую помощь",
+              "value": "СВО"
+            }
+          ],
+          "quote": "Моему отцу вообще не оказывают медицинскую помощь"
+        }
+      ]
+    }
+  },
+  {
+    "id": "07_ukrainian_location",
+    "raw": {
+      "issues": [
+        {
+          "category": "location_ukraine",
+          "facts": {
+            "birth_date": {
+              "quote": "",
+              "value": ""
+            },
+            "name": {
+              "quote": "Тестенко Петра Олеговича",
+              "value": "Тестенко Петра Олеговича"
+            },
+            "region": {
+              "quote": "",
+              "value": ""
+            },
+            "relation": {
+              "quote": "моего брата",
+              "value": "brother"
+            },
+            "service": {
+              "quote": "",
+              "value": ""
+            },
+            "unit": {
+              "quote": "",
+              "value": ""
+            }
+          },
+          "markers": [
+            {
+              "quote": "гражданина Украины",
+              "value": "НЕСОВЕРШ."
+            }
+          ],
+          "quote": "Прошу установить местонахождение моего брата, гражданина Украины Тестенко Петра Олеговича."
+        }
+      ]
+    }
+  },
+  {
+    "id": "08_leave",
+    "raw": {
+      "issues": [
+        {
+          "category": "leave_denied",
+          "facts": {
+            "birth_date": {
+              "quote": "",
+              "value": ""
+            },
+            "name": {
+              "quote": "",
+              "value": ""
+            },
+            "region": {
+              "quote": "",
+              "value": ""
+            },
+            "relation": {
+              "quote": "мужу",
+              "value": "husband"
+            },
+            "service": {
+              "quote": "военнослужащий, проходящий службу по контракту",
+              "value": "contract"
+            },
+            "unit": {
+              "quote": "",
+              "value": ""
+            }
+          },
+          "markers": [
+            {
+              "quote": "мужу",
+              "value": "СВО"
+            }
+          ],
+          "quote": "Моему мужу не предоставляют отпуск."
+        }
+      ]
+    }
+  },
+  {
+    "id": "09_regional",
+    "raw": {
+      "issues": [
+        {
+          "category": "regional_payment",
+          "facts": {
+            "birth_date": {
+              "quote": "",
+              "value": ""
+            },
+            "name": {
+              "quote": "",
+              "value": ""
+            },
+            "region": {
+              "quote": "Нижегородской области",
+              "value": "Нижегородской области"
+            },
+            "relation": {
+              "quote": "моему супругу",
+              "value": "sister"
+            },
+            "service": {
+              "quote": "по контракту",
+              "value": "contract"
+            },
+            "unit": {
+              "quote": "",
+              "value": ""
+            }
+          },
+          "markers": [
+            {
+              "quote": "по контракту",
+              "value": "СВО"
+            }
+          ],
+          "quote": "не выплатили региональную выплату Нижегородской области"
+        }
+      ]
+    }
+  },
+  {
+    "id": "10_injury_payments",
+    "raw": {
+      "issues": [
+        {
+          "category": "edv_injury",
+          "facts": {
+            "birth_date": {
+              "quote": "",
+              "value": ""
+            },
+            "name": {
+              "quote": "",
+              "value": ""
+            },
+            "region": {
+              "quote": "",
+              "value": ""
+            },
+            "relation": {
+              "quote": "",
+              "value": ""
+            },
+            "service": {
+              "quote": "",
+              "value": ""
+            },
+            "unit": {
+              "quote": "",
+              "value": ""
+            }
+          },
+          "markers": [
+            {
+              "quote": "Мой сын, участвующий в СВО",
+              "value": "СВО"
+            },
+            {
+              "quote": "не получил ЕДВ и страховые выплаты по ранению",
+              "value": "СВО"
+            }
+          ],
+          "quote": "Мой сын, участвующий в СВО, получил ранение. Он не получил ЕДВ и страховые выплаты по ранению."
+        }
+      ]
+    }
+  },
+  {
+    "id": "11_corruption",
+    "raw": {
+      "issues": [
+        {
+          "category": "corruption",
+          "facts": {
+            "birth_date": {
+              "quote": "",
+              "value": ""
+            },
+            "name": {
+              "quote": "",
+              "value": ""
+            },
+            "region": {
+              "quote": "",
+              "value": ""
+            },
+            "relation": {
+              "quote": "",
+              "value": ""
+            },
+            "service": {
+              "quote": "",
+              "value": ""
+            },
+            "unit": {
+              "quote": "",
+              "value": ""
+            }
+          },
+          "markers": [
+            {
+              "quote": "Сообщаю о возможном коррупционном преступлении: вымогательстве взятки у организации.",
+              "value": "КОРР"
+            }
+          ],
+          "quote": "Сообщаю о возможном коррупционном преступлении: вымогательстве взятки у организации."
+        }
+      ]
+    }
+  },
+  {
+    "id": "12_housing",
+    "raw": {
+      "issues": [
+        {
+          "category": "housing_resettlement",
+          "facts": {
+            "birth_date": {
+              "quote": "",
+              "value": ""
+            },
+            "name": {
+              "quote": "",
+              "value": ""
+            },
+            "region": {
+              "quote": "",
+              "value": ""
+            },
+            "relation": {
+              "quote": "",
+              "value": ""
+            },
+            "service": {
+              "quote": "",
+              "value": ""
+            },
+            "unit": {
+              "quote": "",
+              "value": ""
+            }
+          },
+          "markers": [
+            {
+              "quote": "Сообщаю о нарушении прав граждан при расселении аварийного жилья",
+              "value": "ВЕТХОЕ"
+            }
+          ],
+          "quote": "Сообщаю о нарушении прав граждан при расселении аварийного жилья"
+        }
+      ]
+    }
+  },
+  {
+    "id": "13_other",
+    "raw": {
+      "issues": [
+        {
+          "category": "other",
+          "facts": {
+            "birth_date": {
+              "quote": "",
+              "value": ""
+            },
+            "name": {
+              "quote": "",
+              "value": ""
+            },
+            "region": {
+              "quote": "",
+              "value": ""
+            },
+            "relation": {
+              "quote": "",
+              "value": ""
+            },
+            "service": {
+              "quote": "",
+              "value": ""
+            },
+            "unit": {
+              "quote": "",
+              "value": ""
+            }
+          },
+          "markers": [],
+          "quote": "Прошу выдать копию ответа по моему прошлому обращению. Номер письма не помню."
+        }
+      ]
+    }
+  },
+  {
+    "id": "14_two_issues",
+    "raw": {
+      "issues": [
+        {
+          "category": "edv_injury",
+          "facts": {
+            "birth_date": {
+              "quote": "",
+              "value": ""
+            },
+            "name": {
+              "quote": "",
+              "value": ""
+            },
+            "region": {
+              "quote": "",
+              "value": ""
+            },
+            "relation": {
+              "quote": "",
+              "value": ""
+            },
+            "service": {
+              "quote": "",
+              "value": ""
+            },
+            "unit": {
+              "quote": "",
+              "value": ""
+            }
+          },
+          "markers": [
+            {
+              "quote": "мой муж не получил денежное довольствие",
+              "value": "СВО"
+            }
+          ],
+          "quote": "мой муж не получил денежное довольствие"
+        },
+        {
+          "category": "leave_denied",
+          "facts": {
+            "birth_date": {
+              "quote": "",
+              "value": ""
+            },
+            "name": {
+              "quote": "",
+              "value": ""
+            },
+            "region": {
+              "quote": "",
+              "value": ""
+            },
+            "relation": {
+              "quote": "",
+              "value": ""
+            },
+            "service": {
+              "quote": "",
+              "value": ""
+            },
+            "unit": {
+              "quote": "",
+              "value": ""
+            }
+          },
+          "markers": [
+            {
+              "quote": "ему не предоставляют отпуск",
+              "value": "СВО"
+            }
+          ],
+          "quote": "ему не предоставляют отпуск"
+        }
+      ]
+    }
+  },
+  {
+    "id": "15_not_birth",
+    "raw": {
+      "issues": [
+        {
+          "category": "search",
+          "facts": {
+            "birth_date": {
+              "quote": "",
+              "value": ""
+            },
+            "name": {
+              "quote": "моего брата",
+              "value": "моего брата"
+            },
+            "region": {
+              "quote": "",
+              "value": ""
+            },
+            "relation": {
+              "quote": "брата",
+              "value": "brother"
+            },
+            "service": {
+              "quote": "участника СВО",
+              "value": "military"
+            },
+            "unit": {
+              "quote": "",
+              "value": ""
+            }
+          },
+          "markers": [
+            {
+              "quote": "участника СВО",
+              "value": "СВО"
+            }
+          ],
+          "quote": "Прошу найти моего брата, участника СВО. Он пропал 04.05.2025. Дата рождения не указана."
+        }
+      ]
+    }
+  },
+  {
+    "id": "16_address_only",
+    "raw": {
+      "issues": [
+        {
+          "category": "leave_denied",
+          "facts": {
+            "birth_date": {
+              "quote": "",
+              "value": ""
+            },
+            "name": {
+              "quote": "",
+              "value": ""
+            },
+            "region": {
+              "quote": "",
+              "value": ""
+            },
+            "relation": {
+              "quote": "",
+              "value": ""
+            },
+            "service": {
+              "quote": "",
+              "value": ""
+            },
+            "unit": {
+              "quote": "",
+              "value": ""
+            }
+          },
+          "markers": [
+            {
+              "quote": "Моему мужу не предоставляют отпуск",
+              "value": "СВО"
+            }
+          ],
+          "quote": "Моему мужу не предоставляют отпуск"
+        }
+      ]
+    }
+  }
+]

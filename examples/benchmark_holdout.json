@@ -1,0 +1,160 @@
+[
+  {
+    "id": "h01_leave",
+    "text": "Моей дочери не дают отпуск.",
+    "expected": [
+      {
+        "category": "leave_denied",
+        "facts": {
+          "relation": "daughter"
+        },
+        "markers": [],
+        "has_fabula": true
+      }
+    ]
+  },
+  {
+    "id": "h02_partial",
+    "text": "Мой отец получил денежное довольствие только частично.",
+    "expected": [
+      {
+        "category": "dd_partial",
+        "facts": {
+          "relation": "father"
+        },
+        "markers": [],
+        "has_fabula": true
+      }
+    ]
+  },
+  {
+    "id": "h03_medical",
+    "text": "Моей матери вообще не оказывают медицинскую помощь.",
+    "expected": [
+      {
+        "category": "medical_none",
+        "facts": {
+          "relation": "mother"
+        },
+        "markers": [],
+        "has_fabula": true
+      }
+    ]
+  },
+  {
+    "id": "h04_quality",
+    "text": "Моя сестра получает лечение, но оно некачественное.",
+    "expected": [
+      {
+        "category": "medical_inadequate",
+        "facts": {
+          "relation": "sister"
+        },
+        "markers": [],
+        "has_fabula": true
+      }
+    ]
+  },
+  {
+    "id": "h05_name",
+    "text": "Мой брат Примеров Олег Петрович не получил денежное довольствие за август.",
+    "expected": [
+      {
+        "category": "dd_missing",
+        "facts": {
+          "relation": "brother",
+          "name": "Примеров Олег Петрович"
+        },
+        "markers": [],
+        "has_fabula": true
+      }
+    ]
+  },
+  {
+    "id": "h06_regional",
+    "text": "Моей дочери не выплатили региональную выплату Тверской области.",
+    "expected": [
+      {
+        "category": "regional_payment",
+        "facts": {
+          "relation": "daughter",
+          "region": "Тверской области"
+        },
+        "markers": [],
+        "has_fabula": true
+      }
+    ]
+  },
+  {
+    "id": "h07_two_people",
+    "text": "Моя сестра не получила денежное довольствие. Моему брату не предоставляют отпуск.",
+    "expected": [
+      {
+        "category": "dd_missing",
+        "facts": {
+          "relation": "sister"
+        },
+        "markers": [],
+        "has_fabula": true
+      },
+      {
+        "category": "leave_denied",
+        "facts": {
+          "relation": "brother"
+        },
+        "markers": [],
+        "has_fabula": true
+      }
+    ]
+  },
+  {
+    "id": "h08_two_same",
+    "text": "Моя дочь не получила денежное довольствие. Также ей не предоставляют отпуск.",
+    "expected": [
+      {
+        "category": "dd_missing",
+        "facts": {
+          "relation": "daughter"
+        },
+        "markers": [],
+        "has_fabula": true
+      },
+      {
+        "category": "leave_denied",
+        "facts": {
+          "relation": "daughter"
+        },
+        "markers": [],
+        "has_fabula": true
+      }
+    ]
+  },
+  {
+    "id": "h09_other",
+    "text": "Прошу сообщить, как получить ответ на прошлое обращение.",
+    "expected": [
+      {
+        "category": "other",
+        "facts": {},
+        "markers": [],
+        "has_fabula": false
+      }
+    ]
+  },
+  {
+    "id": "h10_event_not_birth",
+    "text": "Прошу найти моего отца, участника СВО, который пропал 12.03.2025. Дату рождения не знаю.",
+    "expected": [
+      {
+        "category": "search",
+        "facts": {
+          "relation": "father"
+        },
+        "markers": [
+          "СВО"
+        ],
+        "has_fabula": true
+      }
+    ]
+  }
+]
